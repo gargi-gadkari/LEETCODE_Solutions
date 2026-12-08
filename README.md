@@ -6,4 +6,12 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [1148-article-views-i](https://github.com/gargi-gadkari/LEETCODE_Solutions/tree/master/1148-article-views-i) |
 | [1683-invalid-tweets](https://github.com/gargi-gadkari/LEETCODE_Solutions/tree/master/1683-invalid-tweets) |
+## Array
+|  |
+| ------- |
+| [0001-two-sum](https://github.com/gargi-gadkari/LEETCODE_Solutions/tree/master/0001-two-sum) |
+## Hash Table
+|  |
+| ------- |
+| [0001-two-sum](https://github.com/gargi-gadkari/LEETCODE_Solutions/tree/master/0001-two-sum) |
 <!---LeetCode Topics End-->
