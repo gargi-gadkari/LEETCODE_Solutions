@@ -1,5 +1,5 @@
 class Solution:
-    def twoSum(self, nums, target):
+    def twoSum (self, nums, target):
         seen = {}  # Stores number: index
         
         for i, num in enumerate(nums):
